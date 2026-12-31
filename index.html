@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>普隆德拉冒險手冊｜RO仙境傳說：口袋戰記寵物圖鑑與羈絆查詢</title>
+  <title>RO仙境傳說：口袋戰記｜寵物圖鑑與羈絆查詢</title>
   <meta name="description" content="RO仙境傳說：口袋戰記寵物圖鑑，快速查詢寵物名稱、類型、職業、戰鬥定位、距離與屬性羈絆，並使用篩選和排序整理搭配。玩家整理的非官方資料，可能與最新版本不同。">
   <link rel="canonical" href="https://cs-william.github.io/My-RO-Tools/">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "普隆德拉冒險手冊｜RO仙境傳說：口袋戰記寵物圖鑑",
+      "name": "RO仙境傳說：口袋戰記寵物圖鑑",
       "url": "https://cs-william.github.io/My-RO-Tools/",
       "description": "查詢 RO 口袋戰記寵物資料，依名稱、類型、職業、戰鬥定位與羈絆篩選及排序。",
       "applicationCategory": "UtilitiesApplication",
@@ -22,8 +22,8 @@
   </script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_TW">
-  <meta property="og:site_name" content="普隆德拉冒險手冊">
-  <meta property="og:title" content="普隆德拉冒險手冊｜RO仙境傳說：口袋戰記寵物圖鑑與羈絆查詢">
+  <meta property="og:site_name" content="RO仙境傳說：口袋戰記">
+  <meta property="og:title" content="RO仙境傳說：口袋戰記｜寵物圖鑑與羈絆查詢">
   <meta property="og:description" content="RO仙境傳說：口袋戰記寵物圖鑑，快速查詢寵物名稱、類型、職業、戰鬥定位、距離與屬性羈絆，並使用篩選和排序整理搭配。玩家整理的非官方資料，可能與最新版本不同。">
   <meta property="og:url" content="https://cs-william.github.io/My-RO-Tools/">
   <meta name="twitter:card" content="summary">
@@ -83,7 +83,7 @@
       grid-template-columns: 1fr;
       gap: 16px;
       width: min(1560px, calc(100% - 36px));
-      margin: 16px auto 48px;
+      margin: 16px auto 20px;
       align-items: start;
     }
 
@@ -257,33 +257,6 @@
 
     .empty { padding: 32px; color: #75827d; text-align: center; }
 
-    .seo-intro {
-      width: min(1560px, calc(100% - 36px));
-      margin: 12px auto 0;
-      padding: 10px 14px;
-      border-left: 2px solid #25866a;
-      color: #46564f;
-    }
-    .seo-intro h2 {
-      margin: 0 0 4px;
-      color: #24352e;
-      font-size: 15px;
-    }
-    .seo-intro p {
-      max-width: 1100px;
-      margin: 0;
-      font-size: 13px;
-      line-height: 1.55;
-    }
-    .seo-faq {
-      width: min(1560px, calc(100% - 36px));
-      margin: 0 auto 36px;
-      color: #46564f;
-    }
-    .seo-faq h2 { margin: 0 0 10px; color: #24352e; font-size: 17px; }
-    .seo-faq details { padding: 10px 0; border-top: 1px solid #dfe6e1; }
-    .seo-faq summary { color: #2e463a; font-weight: 700; cursor: pointer; }
-    .seo-faq p { margin: 6px 0 0; font-size: 13px; line-height: 1.55; }
     .site-stats-updated {
       color: #8193b5;
       font-size: 11px;
@@ -552,7 +525,7 @@
     }
 
     @media (max-width: 760px) {
-      .workspace, .seo-intro { width: min(100% - 24px, 680px); }
+      .workspace { width: min(100% - 24px, 680px); }
       .filter-layout { grid-template-columns: 1fr; }
       .filter-top { grid-template-columns: 1fr 1fr; }
       .results-heading { align-items: flex-start; }
@@ -644,7 +617,7 @@
     @media (max-width: 760px) {
       .topbar { align-items: flex-start; flex-direction: column; gap: 12px; }
       .server-meta { justify-content: flex-start; }
-      .workspace, .seo-intro { width: min(100% - 24px, 680px); }
+      .workspace { width: min(100% - 24px, 680px); }
       .workspace { margin-top: 12px; }
     }
 
@@ -666,8 +639,7 @@
           "name name"
           "tier card_type"
           "family size"
-          "role monster"
-          "job job"
+          "attribute role"
           "bonds bonds";
         overflow: hidden;
         border: 1px solid #dfe6e1;
@@ -697,10 +669,9 @@
       tbody td:nth-child(3) { grid-area: name; font-size: 15px; }
       tbody td:nth-child(4) { grid-area: family; }
       tbody td:nth-child(5) { grid-area: size; }
-      tbody td:nth-child(6) { grid-area: role; }
-      tbody td:nth-child(7) { grid-area: job; }
-      tbody td:nth-child(8) { grid-area: monster; }
-      tbody td:nth-child(9) { grid-area: bonds; border-bottom: 0; }
+      tbody td:nth-child(6) { grid-area: attribute; }
+      tbody td:nth-child(7) { grid-area: role; }
+      tbody td:nth-child(8) { grid-area: bonds; border-bottom: 0; }
       tbody td.empty { grid-column: 1 / -1; }
     }
 
@@ -819,10 +790,10 @@
       background: #e7f3e2;
     }
     .site-stats, .site-stats-updated { color: #587482; }
-    .site-stats, .site-stats-updated { color: #c5e7ee; }
-    .site-stats-item span { color: #b6dce5; }
-    .site-stats-item strong { color: #f2fbff; }
-    .site-stats-divider { color: #76c6d3; }
+    .site-stats, .site-stats-updated { color: var(--muted); }
+    .site-stats-item span { color: var(--muted); }
+    .site-stats-item strong { color: var(--ink); }
+    .site-stats-divider { color: var(--line-strong); }
 
     .panel, .results, .results-heading {
       border-color: #add5e1;
@@ -921,12 +892,6 @@
     tbody td { border-bottom-color: #e6dfce; }
     tbody td::before { color: #5c7a87; }
 
-    .seo-intro { color: #435f6e; border-left-color: #159fba; }
-    .seo-intro h2 { color: #215e76; }
-    .seo-faq { color: #435f6e; }
-    .seo-faq h2, .seo-faq summary { color: #215e76; }
-    .seo-faq details { border-top-color: #add5e1; }
-
     body { font-size: 16px; }
     body .server-item span,
     body .server-item strong,
@@ -935,11 +900,6 @@
     body .site-stats-updated,
     body .site-stats-item span,
     body .site-stats-item strong,
-    body .seo-intro h2,
-    body .seo-intro p,
-    body .seo-faq h2,
-    body .seo-faq p,
-    body .seo-faq summary,
     body .filter-group h3,
     body .filter-section-title h3,
     body .filter-section-title span,
@@ -969,48 +929,15 @@
       .site-stats { flex-wrap: wrap; white-space: normal; }
     }
 
-    .filter-group {
-      transition: border-color .2s ease, box-shadow .2s ease;
-    }
-    .panel, .results, .results-heading {
-      border-color: #c3dce2;
-      box-shadow: 0 10px 28px #31556a1c, 0 2px 6px #c79c5110, inset 0 1px #ffffffcc;
-    }
     .filter-checkbox, .bond-option, .pair-option {
-      position: relative;
-      overflow: hidden;
-      transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
-    }
-    .filter-checkbox::after, .bond-option::after, .pair-option::after {
-      position: absolute;
-      top: -80%;
-      left: -45%;
-      width: 34%;
-      height: 260%;
-      background: linear-gradient(90deg, transparent, #ffffffc9, transparent);
-      content: "";
-      opacity: 0;
-      pointer-events: none;
-      transform: translateX(-220%) rotate(25deg);
+      transition: border-color .18s ease, background-color .18s ease, color .18s ease, box-shadow .18s ease;
     }
     @media (hover: hover) and (pointer: fine) {
-      .filter-group:hover {
-        border-color: #8bc7d5;
-        box-shadow: 0 7px 20px #168ca51c;
-      }
       .filter-checkbox:hover, .bond-option:hover, .pair-option:hover {
-        border-color: #21aeca;
-        box-shadow: 0 5px 16px #168ca52b, 0 0 0 1px #ffffffb3;
-        transform: translateY(-2px);
+        border-color: var(--line-strong);
+        box-shadow: none;
+        transform: none;
       }
-      .filter-checkbox:hover::after, .bond-option:hover::after, .pair-option:hover::after {
-        animation: sparkle-sweep .75s ease-out;
-      }
-    }
-    @keyframes sparkle-sweep {
-      0% { opacity: 0; transform: translateX(-220%) rotate(25deg); }
-      18% { opacity: .9; }
-      100% { opacity: 0; transform: translateX(520%) rotate(25deg); }
     }
   </style>
   <style>
@@ -1020,11 +947,11 @@
       --surface: rgba(29, 30, 35, 0.96);
       --surface-strong: #24252b;
       --surface-soft: #303138;
-      --line: rgba(213, 205, 190, 0.14);
-      --line-strong: rgba(213, 205, 190, 0.28);
-      --accent: #c7b393;
-      --accent-strong: #a88d6d;
-      --gold: #dfcaa8;
+      --line: rgba(213, 205, 190, 0.10);
+      --line-strong: rgba(213, 205, 190, 0.24);
+      --accent: #c8b99f;
+      --accent-strong: #a9977b;
+      --gold: #d8c6a5;
       --shadow: 0 18px 45px rgba(10, 10, 12, 0.38);
     }
 
@@ -1044,7 +971,16 @@
     }
 
     .brand h1 { color: var(--ink); }
-    .brand-subtitle { color: var(--muted); }
+    .brand-subtitle {
+      color: var(--muted);
+    }
+    body .brand-subtitle {
+      margin: 0;
+      font-size: 11px;
+      letter-spacing: 0;
+      line-height: 1.4;
+    }
+    .warning-mark { color: var(--accent); font-weight: 700; }
     .server-item {
       border-color: var(--line);
       background: var(--surface);
@@ -1064,23 +1000,24 @@
       width: min(1740px, calc(100% - 36px));
       margin-top: 18px;
     }
-    .sidebar { position: sticky; top: 18px; align-self: start; }
+    .sidebar { align-self: start; min-width: 0; }
     .panel,
     .results,
     .results-heading {
       border-color: var(--line);
       background: var(--surface);
-      box-shadow: var(--shadow), inset 0 1px rgba(255, 255, 255, 0.025);
+      box-shadow: 0 8px 22px rgba(10, 10, 12, 0.24);
     }
 
     .filter-panel { gap: 12px; }
     .filter-top,
     .filter-layout,
+    .filter-stack { grid-template-columns: 1fr; gap: 10px; }
     .filter-stack { grid-template-columns: 1fr; gap: 12px; }
     .filter-group,
     .bond-group {
-      border-color: var(--line);
-      background: rgba(10, 27, 28, 0.72);
+      border-color: transparent;
+      background: rgba(255, 255, 255, 0.025);
     }
     .filter-group h3,
     .bond-group h3 { color: var(--accent); }
@@ -1089,33 +1026,54 @@
     .filter-checkbox,
     .bond-option,
     .pair-option {
-      border-color: var(--line);
-      color: #c7d5d1;
-      background: #292a30;
+      border-color: rgba(213, 205, 190, 0.08);
+      color: #d2d0c9;
+      background: rgba(255, 255, 255, 0.035);
     }
+    .filter-checkbox,
+    .bond-option { border-radius: 999px; }
     .filter-checkbox:has(input:checked),
     .bond-option:has(input:checked),
     .pair-option:has(input:checked) {
-      border-color: rgba(199, 179, 147, 0.58);
-      color: #effaf6;
-      background: #3a382f;
-      box-shadow: 0 0 0 1px rgba(199, 179, 147, 0.08);
+      border-color: rgba(200, 185, 159, 0.52);
+      color: var(--ink);
+      background: rgba(200, 185, 159, 0.13);
+      box-shadow: none;
     }
     .filter-checkbox input,
     .bond-option input,
     .pair-option input { accent-color: var(--accent); }
     .pair-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .pair-option {
-      min-height: 58px;
-      background: linear-gradient(145deg, #343238, #292a30);
+      min-height: 42px;
+      padding-block: 7px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.025);
+    }
+    .pair-copy {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      min-width: 0;
+      white-space: nowrap;
     }
     .pair-job { color: var(--muted); }
     .pair-role { color: var(--ink); }
-    .pair-arrow { color: var(--gold); }
+    .pair-arrow { color: var(--muted); font-size: .9em; }
+    body .pair-job,
+    body .pair-role { font-size: 13px; }
+    .pair-role {
+      padding: 2px 7px;
+      border-radius: 999px;
+      color: #e5d7bd;
+      background: rgba(216, 198, 165, 0.12);
+      font-weight: 650;
+    }
+    body .pair-role { font-size: 11px; }
 
-    .checkbox-grid,
-    .element-options,
+    .checkbox-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .type-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .element-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .card-options {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -1129,6 +1087,8 @@
       min-height: 38px;
       padding-inline: 4px;
       white-space: nowrap;
+      font-size: 11px;
+      gap: 3px;
     }
     .card-options .filter-checkbox:nth-child(1),
     .card-options .filter-checkbox:nth-child(2),
@@ -1150,7 +1110,7 @@
     }
     input[type="search"]:focus,
     select:focus {
-      outline: 2px solid rgba(199, 179, 147, 0.45);
+      outline: 2px solid rgba(200, 185, 159, 0.55);
       border-color: var(--accent);
     }
     button {
@@ -1160,11 +1120,47 @@
     }
     button:hover {
       border-color: rgba(199, 179, 147, 0.62);
-      color: #baf4df;
-      background: #414139;
+      color: var(--ink);
+      background: #3b3b3f;
     }
 
     .results-heading { padding: 12px 14px; }
+    .table-wrap,
+    html,
+    body {
+      scrollbar-color: rgba(200, 185, 159, 0.42) transparent;
+      scrollbar-width: thin;
+    }
+    html::-webkit-scrollbar,
+    body::-webkit-scrollbar,
+    .table-wrap::-webkit-scrollbar { width: 8px; height: 8px; }
+    html::-webkit-scrollbar-track,
+    body::-webkit-scrollbar-track,
+    .table-wrap::-webkit-scrollbar-track,
+    html::-webkit-scrollbar-corner,
+    body::-webkit-scrollbar-corner,
+    .table-wrap::-webkit-scrollbar-corner { background: transparent; }
+    html::-webkit-scrollbar-thumb,
+    body::-webkit-scrollbar-thumb,
+    .table-wrap::-webkit-scrollbar-thumb {
+      border: 2px solid transparent;
+      border-radius: 999px;
+      background: rgba(200, 185, 159, 0.42);
+      background-clip: padding-box;
+    }
+    html::-webkit-scrollbar-thumb:hover,
+    body::-webkit-scrollbar-thumb:hover,
+    .table-wrap::-webkit-scrollbar-thumb:hover { background: rgba(200, 185, 159, 0.68); }
+    .filter-checkbox:focus-within,
+    .bond-option:focus-within,
+    .pair-option:focus-within {
+      outline: 2px solid rgba(200, 185, 159, 0.72);
+      outline-offset: 2px;
+    }
+    .filter-checkbox::after,
+    .bond-option::after,
+    .pair-option::after { display: none; }
+
     .collection-actions {
       display: grid;
       grid-template-columns: minmax(180px, 1fr) auto auto auto auto;
@@ -1174,14 +1170,14 @@
     }
     .search-control { width: 100%; min-width: 180px; }
     .minimum-bond-control { color: var(--muted); }
-    .minimum-bond-control select { width: 110px; }
-    .summary { color: #bdcbc8; }
+    .minimum-bond-control select { width: 145px; min-width: 145px; }
+    .summary { color: #c0bbb1; }
 
-    th { color: #bbb8af; background: #292a30; }
+    th { color: #c7c3b9; background: #292a30; }
     th,
     td { border-bottom-color: var(--line); }
     tbody tr { transition: background 160ms ease; }
-    tbody tr:hover { background: #33343a; }
+    tbody tr:hover { background: rgba(200, 185, 159, 0.075); }
     td.name { color: #eff7f4; }
     .tag {
       border: 1px solid rgba(199, 179, 147, 0.20);
@@ -1195,36 +1191,51 @@
       background: var(--surface-strong);
     }
     tbody td { color: #d4d2cb; }
+    @media (min-width: 761px) {
+      tbody tr { background: transparent; }
+      tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.018); }
+    }
 
-    .seo-intro,
-    .seo-faq { color: #aabcb7; }
-    .seo-intro h2,
-    .seo-faq h2,
-    .seo-faq summary { color: var(--ink); }
-    .seo-intro { border-left-color: var(--accent); }
-    .seo-faq details { border-top-color: var(--line); }
+    .filter-group h3::before,
+    .bond-group h3::before { color: var(--accent); }
     .type-group h3::before { color: var(--accent); }
     .card-group h3::before { color: var(--gold); }
     .distance-group h3::before { color: var(--accent); }
     .role-pair-group h3::before { color: var(--gold); }
 
-    @media (max-width: 1180px) {
+    @media (max-width: 1299px) {
       .workspace { grid-template-columns: 1fr; }
-      .sidebar { position: static; }
+      .sidebar {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        scrollbar-gutter: auto;
+      }
       .filter-panel { position: static; }
-      .filter-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filter-top,
       .filter-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .filter-stack { grid-template-columns: 1fr; }
+      .type-options,
+      .element-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .pair-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 761px) and (max-width: 1100px) {
+      .topbar h1 { font-size: 20px; white-space: nowrap; }
     }
 
     @media (max-width: 760px) {
       .topbar { gap: 10px; padding: 12px 14px; }
-      .brand-subtitle { display: none; }
-      .server-meta { width: 100%; flex-wrap: nowrap; overflow-x: auto; }
+      .brand { max-width: 100%; }
+      body .brand-subtitle { max-width: 100%; margin: 0; font-size: 11px; white-space: normal; }
+      .server-meta { width: 100%; flex-wrap: wrap; overflow: visible; }
       .server-item { flex: 0 0 auto; }
-      .workspace,
-      .seo-intro,
-      .seo-faq { width: calc(100% - 20px); }
+      .site-stats {
+        flex: 1 0 100%;
+        width: 100%;
+        justify-content: flex-start;
+      }
+      .workspace { width: calc(100% - 20px); }
       .workspace { margin-top: 10px; gap: 12px; }
       .filter-top,
       .filter-layout { grid-template-columns: 1fr; }
@@ -1261,9 +1272,7 @@
     }
 
     @media (max-width: 520px) {
-      .workspace,
-      .seo-intro,
-      .seo-faq { width: calc(100% - 16px); }
+      .workspace { width: calc(100% - 16px); }
       .topbar h1 { font-size: 17px; }
       .server-item { padding: 6px 8px; }
       .server-badge { padding: 6px 8px; }
@@ -1272,19 +1281,141 @@
       .pair-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .type-options,
       .checkbox-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .element-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .element-options .bond-option { justify-content: flex-start; }
+      .element-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .element-options .bond-option {
+        justify-content: center;
+        min-height: 34px;
+        padding: 4px;
+        gap: 3px;
+      }
+      body .element-options .bond-option { font-size: 13px; }
+      .collection-actions {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+      }
+      .search-control,
+      .minimum-bond-control,
+      .summary,
+      .mobile-sort-control,
+      .clear-filters {
+        grid-column: 1;
+      }
+      .search-control { grid-row: 1; }
+      .minimum-bond-control {
+        grid-row: 2;
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        width: 100%;
+        gap: 8px;
+      }
+      .minimum-bond-control select {
+        width: 100%;
+        min-width: 0;
+      }
+      .summary {
+        grid-row: 3;
+        justify-self: start;
+        text-align: left;
+      }
+      .mobile-sort-control { grid-row: 4; }
+      .clear-filters {
+        grid-row: 5;
+        justify-self: end;
+      }
       tbody { gap: 8px; padding: 8px; }
       tbody tr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       tbody td { padding: 8px 9px; }
+    }
+    @media (max-width: 360px) {
+      .pair-options { grid-template-columns: 1fr; }
+    }
+
+    @media (min-width: 1300px) and (min-height: 900px) {
+      html {
+        height: 100%;
+        overflow: hidden;
+      }
+      body {
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr);
+        height: 100vh;
+        min-height: 0;
+        overflow: hidden;
+      }
+      .topbar { min-height: 72px; padding-block: 9px; }
+      .workspace {
+        grid-template-columns: minmax(300px, 340px) minmax(0, 1fr);
+        align-items: stretch;
+        min-height: 0;
+        margin: 8px auto;
+      }
+      .sidebar {
+        position: static;
+        height: 100%;
+        max-height: none;
+        overflow: visible;
+        scrollbar-gutter: auto;
+      }
+      .filter-panel {
+        height: 100%;
+        gap: 6px;
+        padding: 8px;
+      }
+      .filter-top { grid-template-columns: 1fr; gap: 6px; }
+      .filter-layout { grid-template-columns: 1fr; gap: 6px; }
+      .filter-stack { grid-template-columns: 1fr; gap: 6px; }
+      .filter-group { padding: 6px; }
+      .filter-group h3 { margin-bottom: 4px; }
+      .type-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .type-options .filter-checkbox { min-height: 30px; padding: 4px; gap: 4px; font-size: 12px; }
+      .card-options { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+      .card-options .filter-checkbox { min-height: 30px; padding: 3px 2px; font-size: 11px; }
+      .element-options { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+      .element-options .bond-option {
+        justify-content: center;
+        min-height: 32px;
+        padding: 4px 3px;
+        gap: 3px;
+      }
+      body .element-options .bond-option { font-size: 14px; }
+      .pair-options { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .pair-option { min-height: 32px; padding: 3px 6px; gap: 5px; }
+      .content {
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr);
+        min-width: 0;
+        min-height: 0;
+      }
+      .results-heading { margin-bottom: 8px; padding: 10px 12px; }
+      .results { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+      .table-wrap {
+        flex: 1;
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+      }
+    }
+
+    @media (min-width: 1300px) and (max-height: 899px) {
+      .workspace { grid-template-columns: 1fr; }
+      .sidebar {
+        position: static;
+        height: auto;
+        max-height: none;
+        overflow: visible;
+      }
+      .filter-top,
+      .filter-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filter-stack { grid-template-columns: 1fr; }
+      .element-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <h1><span class="brand-mark" aria-hidden="true">✤</span> 普隆德拉冒險手冊</h1>
-      <p class="brand-subtitle">RO仙境傳說：口袋戰記・寵物圖鑑</p>
+      <h1><span class="brand-mark" aria-hidden="true">✤</span> RO仙境傳說：口袋戰記</h1>
+      <p class="brand-subtitle"><span class="warning-mark" aria-hidden="true">※</span> 非官方玩家整理；資料請以遊戲內最新資訊為準。</p>
     </div>
     <div class="server-meta" aria-label="伺服器、公會與網站資訊">
       <div class="server-item"><span>伺服器</span><strong>普隆德拉 1</strong></div>
@@ -1300,10 +1431,6 @@
       </section>
     </div>
   </header>
-  <section class="seo-intro" aria-labelledby="seo-intro-title">
-    <h2 id="seo-intro-title">冒險者資料室｜寵物與羈絆整理</h2>
-    <p>查詢《RO仙境傳說：口袋戰記》寵物資料，快速搜尋寵物名稱，並依類型、職業、戰鬥定位、距離羈絆與屬性羈絆篩選及排序，方便比較寵物搭配。本圖鑑由玩家整理，並非官方資料；遊戲資料可能隨版本更新而變動，請以遊戲內資訊為準。</p>
-  </section>
   <main class="workspace">
     <aside class="sidebar">
       <section class="panel filter-panel" aria-label="篩選條件">
@@ -1313,7 +1440,7 @@
             <div id="family-options" class="checkbox-options checkbox-grid type-options"></div>
           </section>
           <section class="filter-group card-group">
-            <h3>卡別</h3>
+            <h3>魔物</h3>
             <div id="card-options" class="checkbox-options card-options"></div>
           </section>
         </div>
@@ -1330,7 +1457,6 @@
           </div>
           <section class="filter-group role-pair-group">
             <h3>職業 × 戰鬥定位</h3>
-            <p class="group-hint">勾選配對同步篩選；同時視為職業羈絆</p>
             <div id="role-pairs" class="pair-options"></div>
           </section>
         </div>
@@ -1342,7 +1468,7 @@
           <label class="search-control">
             <input id="search" type="search" aria-label="依寵物名稱搜尋" placeholder="寵物名稱搜尋">
           </label>
-          <label class="minimum-bond-control">羈絆
+          <label class="minimum-bond-control"><span>羈絆</span>
             <select id="minimum-bonds"></select>
           </label>
           <label class="mobile-sort-control">排序
@@ -1351,18 +1477,16 @@
               <option value="name:-1">寵物名（降冪）</option>
               <option value="tier:-1">T級（T1 → T5）</option>
               <option value="tier:1">T級（T5 → T1）</option>
-              <option value="card_type:-1">卡別（UR → N）</option>
-              <option value="card_type:1">卡別（N → UR）</option>
+              <option value="card_type:-1">魔物（UR → N）</option>
+              <option value="card_type:1">魔物（N → UR）</option>
               <option value="family:1">類型（升冪）</option>
               <option value="family:-1">類型（降冪）</option>
               <option value="size:1">體型（升冪）</option>
               <option value="size:-1">體型（降冪）</option>
+              <option value="attribute:1">屬性（升冪）</option>
+              <option value="attribute:-1">屬性（降冪）</option>
               <option value="battle_role:1">戰鬥定位（升冪）</option>
               <option value="battle_role:-1">戰鬥定位（降冪）</option>
-              <option value="job:1">職業（升冪）</option>
-              <option value="job:-1">職業（降冪）</option>
-              <option value="monster:-1">魔物（MVP → Normal）</option>
-              <option value="monster:1">魔物（Normal → MVP）</option>
               <option value="bonds:-1">符合的羈絆（3 → 0）</option>
               <option value="bonds:1">符合的羈絆（0 → 3）</option>
             </select>
@@ -1377,13 +1501,12 @@
             <thead>
               <tr>
                 <th><button class="sort-button" data-sort="tier" type="button">T級<span class="sort-indicator" aria-hidden="true"></span></button></th>
-                <th><button class="sort-button" data-sort="card_type" type="button">卡別<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                <th><button class="sort-button" data-sort="card_type" type="button">魔物<span class="sort-indicator" aria-hidden="true"></span></button></th>
                 <th><button class="sort-button" data-sort="name" type="button">寵物名<span class="sort-indicator" aria-hidden="true"></span></button></th>
                 <th><button class="sort-button" data-sort="family" type="button">類型<span class="sort-indicator" aria-hidden="true"></span></button></th>
                 <th><button class="sort-button" data-sort="size" type="button">體型<span class="sort-indicator" aria-hidden="true"></span></button></th>
+                <th><button class="sort-button" data-sort="attribute" type="button">屬性<span class="sort-indicator" aria-hidden="true"></span></button></th>
                 <th><button class="sort-button" data-sort="battle_role" type="button">戰鬥定位<span class="sort-indicator" aria-hidden="true"></span></button></th>
-                <th><button class="sort-button" data-sort="job" type="button">職業<span class="sort-indicator" aria-hidden="true"></span></button></th>
-                <th><button class="sort-button" data-sort="monster" type="button">魔物<span class="sort-indicator" aria-hidden="true"></span></button></th>
                 <th><button class="sort-button" data-sort="bonds" type="button">符合的羈絆<span class="sort-indicator" aria-hidden="true"></span></button></th>
               </tr>
             </thead>
@@ -1393,19 +1516,8 @@
       </section>
     </section>
   </main>
-  <section class="seo-faq" aria-labelledby="seo-faq-title">
-    <h2 id="seo-faq-title">寵物圖鑑使用說明</h2>
-    <details>
-      <summary>如何查詢口袋戰記寵物與羈絆？</summary>
-      <p>輸入寵物名稱可搜尋圖鑑；也可勾選類型、職業與戰鬥定位配對、距離或屬性羈絆，再依欄位排序結果。</p>
-    </details>
-    <details>
-      <summary>這份 RO 口袋戰記寵物資料是官方資訊嗎？</summary>
-      <p>不是。本頁是玩家整理的非官方寵物圖鑑，資料不會即時同步遊戲更新，請以官方公告及遊戲內資訊為準。</p>
-    </details>
-  </section>
   <script>
-    const pets = [{"tier":"T4","card_type":"R","name":"帕莎納","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"狡猾的帕莎納","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T1","card_type":"R","name":"狡猾的礦工魔","family":"人形","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"強壯的礦工工頭","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"傑洛米","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"發狂的諾可伊","family":"人形","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"詛咒的諾可伊","family":"人形","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"感染的礦工工頭","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"感染的礦工魔","family":"人形","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"暴躁的傑洛米","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"諾可伊","family":"人形","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"礦工工頭","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"礦工魔","family":"人形","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"魔骸工頭","family":"人形","size":"超大型","battle_role":"牧師·物理","job":"服事","monster":"MINI","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"蠱惑的帕莎納","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"蠱惑的傑洛米","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T3","card_type":"N","name":"工蟻","family":"昆蟲","size":"小型","battle_role":"坦克·魔法","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"巨象甲蟲","family":"昆蟲","size":"中型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SSR","name":"巨顎蟻","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"MINI","bond_distance":"近戰","bond_element":"地屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"白蟻","family":"昆蟲","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"艾吉歐蜈蚣","family":"昆蟲","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"克瑞米","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T3","card_type":"R","name":"兵蟻","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"R","name":"卷甲蟲","family":"昆蟲","size":"小型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"幸運的巨象甲蟲","family":"昆蟲","size":"中型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"幸運的兵蟻","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"N","name":"厚實的工蟻","family":"昆蟲","size":"小型","battle_role":"坦克·魔法","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"厚實的瑪勒盜蟲","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"毒紋蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T3","card_type":"N","name":"狡猾的蒼蠅","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Normal","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T1","card_type":"SSR","name":"重金屬蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"MINI","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T2","card_type":"N","name":"浮勒盜蟲","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T2","card_type":"N","name":"堅硬的浮勒盜蟲","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T1","card_type":"R","name":"堅硬的蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"堅硬的瓢蟲","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"堅硬的鍬形蟲","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"N","name":"強壯的鐵蠍","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Normal","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T1","card_type":"N","name":"敏捷的綠棉蟲","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Normal","bond_distance":"遠程","bond_element":"地屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"蚯蚓","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"發狂的艾吉歐蜈蚣","family":"昆蟲","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"發狂的克瑞米","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T3","card_type":"SR","name":"發狂的蚯蚓","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"發狂的蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"詛咒的巨象甲蟲","family":"昆蟲","size":"中型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"詛咒的搖滾蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"詛咒的蜂兵","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T1","card_type":"N","name":"詛咒的綠棉蟲","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Normal","bond_distance":"遠程","bond_element":"地屬性","bond_job":"法師"},{"tier":"T3","card_type":"N","name":"詛咒的蒼蠅","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Normal","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"詛咒的蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"詛咒的蠍子","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T2","card_type":"UR","name":"黃金蟲","family":"昆蟲","size":"超大型","battle_role":"坦克·魔法","job":"劍士","monster":"MVP","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"黑蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"感染的兵蟻","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"R","name":"感染的卷甲蟲","family":"昆蟲","size":"小型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"感染的蚯蚓","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"感染的蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"感染的鍬形蟲","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"SR","name":"搖滾蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SSR","name":"蜂后","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"MINI","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"蜂兵","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T2","card_type":"R","name":"瑪勒盜蟲","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T1","card_type":"N","name":"綠棉蟲","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Normal","bond_distance":"遠程","bond_element":"地屬性","bond_job":"法師"},{"tier":"T3","card_type":"N","name":"蒼蠅","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Normal","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T3","card_type":"R","name":"憤怒的白蟻","family":"昆蟲","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"暴躁的卷甲蟲","family":"昆蟲","size":"小型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"暴躁的黑蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"瓢蟲","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"UR","name":"龍蠅","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"MVP","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"R","name":"鍬形蟲","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SSR","name":"隱翅飛蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"UR","name":"蟻后","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","monster":"MVP","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"蠍子","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T4","card_type":"N","name":"鐵蠍","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Normal","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"蠱惑的工蟻","family":"昆蟲","size":"小型","battle_role":"坦克·魔法","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"蠱惑的白蟻","family":"昆蟲","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"蠱惑的艾吉歐蜈蚣","family":"昆蟲","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"蠱惑的克瑞米","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T2","card_type":"N","name":"蠱惑的浮勒盜蟲","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"蠱惑的黑蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T2","card_type":"R","name":"蠱惑的瑪勒盜蟲","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T2","card_type":"N","name":"蠱惑的瓢蟲","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T4","card_type":"N","name":"蠱惑的鐵蠍","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Normal","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"靈巧的搖滾蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"靈巧的蜂兵","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T4","card_type":"R","name":"靈巧的蠍子","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SSR","name":"鑽地沙蟲","family":"昆蟲","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"木乃伊","family":"幽靈","size":"大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"白幽靈","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"伊特瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T4","card_type":"R","name":"岩石龜","family":"幽靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T2","card_type":"UR","name":"幽靈波利","family":"幽靈","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"MVP","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T2","card_type":"R","name":"狡猾的白幽靈","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T4","card_type":"R","name":"狡猾的岩石龜","family":"幽靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"堅硬的伊特瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T4","card_type":"R","name":"畢萊特","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"詛咒的木乃伊","family":"幽靈","size":"大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"詛咒的岩石龜","family":"幽靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T4","card_type":"R","name":"感染的畢萊特","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"憤怒的木乃伊","family":"幽靈","size":"大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"憤怒的畢萊特","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T2","card_type":"R","name":"蠱惑的白幽靈","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"蠱惑的伊特瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SSR","name":"鑽心瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"MINI","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SSR","name":"七彩大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","monster":"MINI","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T1","card_type":"R","name":"土撥鼠","family":"動物","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T2","card_type":"SR","name":"大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T1","card_type":"N","name":"小野豬","family":"動物","size":"小型","battle_role":"坦克·物理","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"小雞","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T1","card_type":"UR","name":"巧克猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"MVP","bond_distance":"近戰","bond_element":"地屬性","bond_job":"戰士"},{"tier":"T2","card_type":"N","name":"白鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"吸血蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"MINI","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"沙漠之狼","family":"動物","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"沙漠巨蜥","family":"動物","size":"超大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"沙漠幼狼","family":"動物","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SSR","name":"狂暴大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SR","name":"禿鷹","family":"動物","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SSR","name":"卷鬃山豬王","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"幸運的土撥鼠","family":"動物","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"N","name":"幸運的小野豬","family":"動物","size":"小型","battle_role":"坦克·物理","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"幸運的沙漠巨蜥","family":"動物","size":"超大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T4","card_type":"N","name":"幸運的傘蜥","family":"動物","size":"大型","battle_role":"刺客·物理","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T1","card_type":"N","name":"幸運的瘋兔","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"厚實的沙漠之狼","family":"動物","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T4","card_type":"R","name":"毒蛇","family":"動物","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T3","card_type":"UR","name":"流浪之狼","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"MVP","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"狡猾的紅蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"狡猾的狸貓","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"紅蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"狸貓","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"狼","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"N","name":"堅硬的沙漠幼狼","family":"動物","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"強壯的禿鷹","family":"動物","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"強壯的毒蛇","family":"動物","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"強壯的藍鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T2","card_type":"N","name":"敏捷的白鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"敏捷的溜溜猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T1","card_type":"SSR","name":"蛋殼小雞","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","monster":"MINI","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"野豬","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"N","name":"傘蜥","family":"動物","size":"大型","battle_role":"刺客·物理","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"發狂的野豬","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"N","name":"發狂的黑蛇","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"詛咒的大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"詛咒的刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"詛咒的毒蛇","family":"動物","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T4","card_type":"N","name":"詛咒的傘蜥","family":"動物","size":"大型","battle_role":"刺客·物理","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"詛咒的溜溜猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"R","name":"詛咒的藍鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T4","card_type":"N","name":"黑蛇","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"感染的大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"感染的白鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"感染的禿鷹","family":"動物","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"感染的狸貓","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"感染的狼","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"感染的野豬","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"感染的瘋兔","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T1","card_type":"SR","name":"溜溜猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"UR","name":"獅鷲獸","family":"動物","size":"超大型","battle_role":"射手·物理","job":"弓箭手","monster":"MVP","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T3","card_type":"SSR","name":"雷極刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T1","card_type":"N","name":"瘋兔","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"憤怒的大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"憤怒的狼","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"暴躁的大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"暴躁的小雞","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SSR","name":"瘟疫毒鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T2","card_type":"R","name":"藍鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"藍瘋兔","family":"動物","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T1","card_type":"R","name":"蠱惑的土撥鼠","family":"動物","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"N","name":"蠱惑的小野豬","family":"動物","size":"小型","battle_role":"坦克·物理","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"蠱惑的小雞","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"蠱惑的沙漠之狼","family":"動物","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"蠱惑的沙漠巨蜥","family":"動物","size":"超大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"蠱惑的沙漠幼狼","family":"動物","size":"小型","battle_role":"戰士·魔法","job":"商人","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T1","card_type":"SR","name":"蠱惑的紅蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T4","card_type":"N","name":"蠱惑的黑蛇","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"靈巧的刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"小巴風特","family":"惡魔","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"小惡魔","family":"惡魔","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T2","card_type":"UR","name":"巴風特","family":"惡魔","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"MVP","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"米杜沙","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"米洛斯","family":"惡魔","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"厚實的米杜沙","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"厚實的米洛斯","family":"惡魔","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"厚實的毒魔菇","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"厚實的曼陀羅魔花","family":"惡魔","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SSR","name":"毒菇首領","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"毒魔菇","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"馬爾杜克","family":"惡魔","size":"超大型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"強壯的小巴風特","family":"惡魔","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"強壯的蛇女伊絲","family":"惡魔","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"敏捷的親衛巨蟻","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"曼陀羅魔花","family":"惡魔","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"蛇女伊絲","family":"惡魔","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"蛇女祭司","family":"惡魔","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T2","card_type":"UR","name":"惡魔波利","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"MVP","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T2","card_type":"R","name":"詛咒的曼陀羅魔花","family":"惡魔","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"Rare","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"詛咒的蛇女伊絲","family":"惡魔","size":"中型","battle_role":"戰士·魔法","job":"商人","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"感染的米洛斯","family":"惡魔","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"感染的毒魔菇","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"感染的馬爾杜克","family":"惡魔","size":"超大型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T4","card_type":"SR","name":"感染的蛇女祭司","family":"惡魔","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"感染的親衛巨蟻","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"SR","name":"憤怒的小惡魔","family":"惡魔","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"憤怒的蛇女祭司","family":"惡魔","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"親衛巨蟻","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"SR","name":"蠱惑的小巴風特","family":"惡魔","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"蠱惑的小惡魔","family":"惡魔","size":"小型","battle_role":"刺客·魔法","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"蠱惑的米杜沙","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"靈巧的馬爾杜克","family":"惡魔","size":"超大型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"巨嘴噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"兇猛魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SSR","name":"兇殘花怪","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"MINI","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SSR","name":"冰拳摩卡","family":"植物","size":"超大型","battle_role":"戰士·魔法","job":"商人","monster":"MINI","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"邪惡向日葵","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"厚實的草精","family":"植物","size":"中型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"草精","family":"植物","size":"中型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T3","card_type":"N","name":"乾扁草精","family":"植物","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"堅硬的摩卡","family":"植物","size":"大型","battle_role":"射手·物理","job":"弓箭手","monster":"Elite","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"強壯的魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"敏捷的乾扁草精","family":"植物","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"詛咒的邪惡向日葵","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"詛咒的草精","family":"植物","size":"中型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T3","card_type":"SR","name":"詛咒的摩卡","family":"植物","size":"大型","battle_role":"射手·物理","job":"弓箭手","monster":"Elite","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T2","card_type":"SR","name":"詛咒的噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"詛咒的樹精","family":"植物","size":"大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"感染的魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SR","name":"憤怒的噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"憤怒的樹精","family":"植物","size":"大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SR","name":"摩卡","family":"植物","size":"大型","battle_role":"射手·物理","job":"弓箭手","monster":"Elite","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T2","card_type":"SR","name":"暴躁的邪惡向日葵","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SR","name":"噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"樹精","family":"植物","size":"大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Rare","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"蠱惑的乾扁草精","family":"植物","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Normal","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SSR","name":"女王甲蟲","family":"聖靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"MINI","bond_distance":"遠程","bond_element":"光屬性","bond_job":"法師"},{"tier":"T1","card_type":"UR","name":"天使波利","family":"聖靈","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"MVP","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"水滴波利","family":"聖靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"火波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"火屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"波利","family":"聖靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"遠程","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"SR","name":"波波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"狡猾的火波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"火屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SR","name":"胡狼頭神","family":"聖靈","size":"超大型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"堅硬的鹿角甲蟲","family":"聖靈","size":"小型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"鹿角甲蟲","family":"聖靈","size":"小型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"發狂的波利","family":"聖靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"遠程","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"SR","name":"詛咒的波波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"詛咒的鹿角甲蟲","family":"聖靈","size":"小型","battle_role":"牧師·物理","job":"服事","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"感染的火波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"火屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SR","name":"感染的胡狼頭神","family":"聖靈","size":"超大型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"憤怒的波波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"Elite","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"暴躁的水滴波利","family":"聖靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"SR","name":"蠱惑的水滴波利","family":"聖靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"SR","name":"蠱惑的波利","family":"聖靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"遠程","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"靈巧的胡狼頭神","family":"聖靈","size":"超大型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"巨石怪","family":"精靈","size":"超大型","battle_role":"射手·物理","job":"弓箭手","monster":"Elite","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T2","card_type":"SSR","name":"血蝴蝶","family":"精靈","size":"小型","battle_role":"射手·物理","job":"弓箭手","monster":"MINI","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T4","card_type":"N","name":"沙妖","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Normal","bond_distance":"遠程","bond_element":"風屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"泥人","family":"精靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"UR","name":"泥怪","family":"精靈","size":"超大型","battle_role":"法師·魔法","job":"魔法師","monster":"MVP","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"長老樹精","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"敏捷的巨石怪","family":"精靈","size":"超大型","battle_role":"射手·物理","job":"弓箭手","monster":"Elite","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"SSR","name":"森林守衛","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"發狂的泥人","family":"精靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"詛咒的泥人","family":"精靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T2","card_type":"N","name":"詛咒的森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SR","name":"感染的長老樹精","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SSR","name":"熔岩波利","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"MINI","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T4","card_type":"N","name":"暴躁的沙妖","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Normal","bond_distance":"遠程","bond_element":"風屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"暴躁的長老樹精","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"蠱惑的巨石怪","family":"精靈","size":"超大型","battle_role":"射手·物理","job":"弓箭手","monster":"Elite","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T4","card_type":"N","name":"蠱惑的沙妖","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Normal","bond_distance":"遠程","bond_element":"風屬性","bond_job":"法師"},{"tier":"T2","card_type":"N","name":"靈巧的森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T4","card_type":"N","name":"靈巧的森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SSR","name":"眼鏡蛇王","family":"動物","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SSR","name":"魔眼蛇女","family":"惡魔","size":"中型","battle_role":"射手·物理","job":"弓箭手","monster":"MINI","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"射手"},{"tier":"T4","card_type":"SSR","name":"牛頭領主","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SSR","name":"怨骨石奴","family":"幽靈","size":"中型","battle_role":"牧師·物理","job":"服事","monster":"MINI","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SSR","name":"月影雷喵","family":"幽靈","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SSR","name":"帕莎娜首領","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SSR","name":"蜥蜴人","family":"人形","size":"大型","battle_role":"射手·物理","job":"弓箭手","monster":"MINI","bond_distance":"遠程","bond_element":"光屬性","bond_job":"射手"},{"tier":"T4","card_type":"UR","name":"沙葬者","family":"精靈","size":"超大型","battle_role":"戰士·魔法","job":"商人","monster":"MVP","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"UR","name":"迷宮守護者","family":"聖靈","size":"大型","battle_role":"牧師·物理","job":"服事","monster":"MVP","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T4","card_type":"UR","name":"古埃及王","family":"人形","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"MVP","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T4","card_type":"UR","name":"法老王","family":"幽靈","size":"大型","battle_role":"戰士·魔法","job":"商人","monster":"MVP","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SSR","name":"石錘巨人","family":"精靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"N","name":"腐屍","family":"幽靈","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"N","name":"卡拉蟹","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T5","card_type":"N","name":"梅納海葵","family":"植物","size":"小型","battle_role":"牧師·魔法","job":"服事","monster":"Normal","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T5","card_type":"N","name":"卡那多斯","family":"動物","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"Normal","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"R","name":"邪骸海盜","family":"惡魔","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"邪骸食人魚","family":"惡魔","size":"小型","battle_role":"戰士·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"人魚","family":"人形","size":"中型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"光屬性","bond_job":"法師"},{"tier":"T5","card_type":"R","name":"劍魚","family":"動物","size":"超大型","battle_role":"戰士·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"水母","family":"動物","size":"小型","battle_role":"戰士·物理","job":"劍士","monster":"Rare","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"馬克","family":"動物","size":"中型","battle_role":"射手·物理","job":"弓箭手","monster":"Rare","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T5","card_type":"R","name":"螃蟹","family":"動物","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"Rare","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"R","name":"海星","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Rare","bond_distance":"遠程","bond_element":"光屬性","bond_job":"法師"},{"tier":"T5","card_type":"SR","name":"短劍海盜骷髏","family":"幽靈","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"變異幽浮水母","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T5","card_type":"SR","name":"人魚士兵長","family":"人形","size":"大型","battle_role":"戰士·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"人魚士兵","family":"人形","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"烏賊","family":"動物","size":"大型","battle_role":"法師·魔法","job":"魔法師","monster":"Elite","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T5","card_type":"SR","name":"貝殼魔靈","family":"精靈","size":"中型","battle_role":"刺客·物理","job":"盜賊","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T5","card_type":"SR","name":"食人魚","family":"動物","size":"小型","battle_role":"戰士·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"螯蝦","family":"動物","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"Elite","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SSR","name":"人魚近衛","family":"人形","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SSR","name":"青琴公主","family":"人形","size":"中型","battle_role":"牧師·魔法","job":"服事","monster":"MINI","bond_distance":"遠程","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T5","card_type":"SSR","name":"賽杜拉","family":"幽靈","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T5","card_type":"SSR","name":"邪骸大副","family":"幽靈","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"SSR","name":"刺甲魔靈","family":"精靈","size":"大型","battle_role":"坦克·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T5","card_type":"SSR","name":"沸血馬克","family":"動物","size":"中型","battle_role":"射手·物理","job":"弓箭手","monster":"MINI","bond_distance":"遠程","bond_element":"火屬性","bond_job":"射手"},{"tier":"T5","card_type":"SSR","name":"變異食人魚","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","monster":"MINI","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T5","card_type":"SSR","name":"紅海星","family":"動物","size":"中型","battle_role":"戰士·物理","job":"劍士","monster":"MINI","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T5","card_type":"UR","name":"海盜之王","family":"幽靈","size":"大型","battle_role":"戰士·物理","job":"劍士","monster":"MVP","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"UR","name":"魔鬼大烏賊","family":"動物","size":"超大型","battle_role":"刺客·物理","job":"盜賊","monster":"MVP","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T5","card_type":"UR","name":"大腳龍蝦","family":"動物","size":"超大型","battle_role":"刺客·物理","job":"盜賊","monster":"MVP","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T5","card_type":"UR","name":"海神","family":"聖靈","size":"大型","battle_role":"牧師·魔法","job":"服事","monster":"MVP","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"}];
+    const pets = [{"tier":"T4","card_type":"R","name":"帕莎納","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"狡猾的帕莎納","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T1","card_type":"R","name":"狡猾的礦工魔","family":"人形","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"強壯的礦工工頭","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"傑洛米","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"發狂的諾可伊","family":"人形","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"詛咒的諾可伊","family":"人形","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"感染的礦工工頭","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"感染的礦工魔","family":"人形","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"暴躁的傑洛米","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"諾可伊","family":"人形","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"礦工工頭","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"礦工魔","family":"人形","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"魔骸工頭","family":"人形","size":"超大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"蠱惑的帕莎納","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"蠱惑的傑洛米","family":"人形","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T3","card_type":"N","name":"工蟻","family":"昆蟲","size":"小型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"巨象甲蟲","family":"昆蟲","size":"中型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SSR","name":"巨顎蟻","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"地屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"白蟻","family":"昆蟲","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"艾吉歐蜈蚣","family":"昆蟲","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"克瑞米","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T3","card_type":"R","name":"兵蟻","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"R","name":"卷甲蟲","family":"昆蟲","size":"小型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"幸運的巨象甲蟲","family":"昆蟲","size":"中型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"幸運的兵蟻","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"N","name":"厚實的工蟻","family":"昆蟲","size":"小型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"厚實的瑪勒盜蟲","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"毒紋蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T3","card_type":"N","name":"狡猾的蒼蠅","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T1","card_type":"SSR","name":"重金屬蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T2","card_type":"N","name":"浮勒盜蟲","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T2","card_type":"N","name":"堅硬的浮勒盜蟲","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T1","card_type":"R","name":"堅硬的蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"堅硬的瓢蟲","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"堅硬的鍬形蟲","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"N","name":"強壯的鐵蠍","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T1","card_type":"N","name":"敏捷的綠棉蟲","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"地屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"蚯蚓","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"發狂的艾吉歐蜈蚣","family":"昆蟲","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"發狂的克瑞米","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T3","card_type":"SR","name":"發狂的蚯蚓","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"發狂的蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"詛咒的巨象甲蟲","family":"昆蟲","size":"中型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"詛咒的搖滾蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"詛咒的蜂兵","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T1","card_type":"N","name":"詛咒的綠棉蟲","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"地屬性","bond_job":"法師"},{"tier":"T3","card_type":"N","name":"詛咒的蒼蠅","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"詛咒的蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"詛咒的蠍子","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T2","card_type":"UR","name":"黃金蟲","family":"昆蟲","size":"超大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"黑蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"感染的兵蟻","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"R","name":"感染的卷甲蟲","family":"昆蟲","size":"小型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"感染的蚯蚓","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"感染的蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"感染的鍬形蟲","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"SR","name":"搖滾蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SSR","name":"蜂后","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"蜂兵","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T2","card_type":"R","name":"瑪勒盜蟲","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T1","card_type":"N","name":"綠棉蟲","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"地屬性","bond_job":"法師"},{"tier":"T3","card_type":"N","name":"蒼蠅","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T3","card_type":"R","name":"憤怒的白蟻","family":"昆蟲","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"暴躁的卷甲蟲","family":"昆蟲","size":"小型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"暴躁的黑蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"蝸牛","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"瓢蟲","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"UR","name":"龍蠅","family":"昆蟲","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"R","name":"鍬形蟲","family":"昆蟲","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SSR","name":"隱翅飛蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"UR","name":"蟻后","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"蠍子","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T4","card_type":"N","name":"鐵蠍","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"蠱惑的工蟻","family":"昆蟲","size":"小型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"蠱惑的白蟻","family":"昆蟲","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"蠱惑的艾吉歐蜈蚣","family":"昆蟲","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"蠱惑的克瑞米","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T2","card_type":"N","name":"蠱惑的浮勒盜蟲","family":"昆蟲","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"蠱惑的黑蟻","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T2","card_type":"R","name":"蠱惑的瑪勒盜蟲","family":"昆蟲","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T2","card_type":"N","name":"蠱惑的瓢蟲","family":"昆蟲","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T4","card_type":"N","name":"蠱惑的鐵蠍","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T2","card_type":"R","name":"靈巧的搖滾蝗蟲","family":"昆蟲","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"靈巧的蜂兵","family":"昆蟲","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T4","card_type":"R","name":"靈巧的蠍子","family":"昆蟲","size":"小型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SSR","name":"鑽地沙蟲","family":"昆蟲","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"木乃伊","family":"幽靈","size":"大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"白幽靈","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"伊特瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T4","card_type":"R","name":"岩石龜","family":"幽靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T2","card_type":"UR","name":"幽靈波利","family":"幽靈","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T2","card_type":"R","name":"狡猾的白幽靈","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T4","card_type":"R","name":"狡猾的岩石龜","family":"幽靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"堅硬的伊特瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T4","card_type":"R","name":"畢萊特","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"詛咒的木乃伊","family":"幽靈","size":"大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"詛咒的岩石龜","family":"幽靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T4","card_type":"R","name":"感染的畢萊特","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"憤怒的木乃伊","family":"幽靈","size":"大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"坦克"},{"tier":"T4","card_type":"R","name":"憤怒的畢萊特","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T2","card_type":"R","name":"蠱惑的白幽靈","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"蠱惑的伊特瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SSR","name":"鑽心瓢蟲","family":"幽靈","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SSR","name":"七彩大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T1","card_type":"R","name":"土撥鼠","family":"動物","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T2","card_type":"SR","name":"大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T3","card_type":"R","name":"大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T1","card_type":"N","name":"小野豬","family":"動物","size":"小型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"小雞","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T1","card_type":"UR","name":"巧克猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"地屬性","bond_job":"戰士"},{"tier":"T2","card_type":"N","name":"白鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"吸血蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"沙漠之狼","family":"動物","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"沙漠巨蜥","family":"動物","size":"超大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"沙漠幼狼","family":"動物","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SSR","name":"狂暴大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SR","name":"禿鷹","family":"動物","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T3","card_type":"R","name":"刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SSR","name":"卷鬃山豬王","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"幸運的土撥鼠","family":"動物","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"N","name":"幸運的小野豬","family":"動物","size":"小型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"幸運的沙漠巨蜥","family":"動物","size":"超大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T4","card_type":"N","name":"幸運的傘蜥","family":"動物","size":"大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T1","card_type":"N","name":"幸運的瘋兔","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"厚實的沙漠之狼","family":"動物","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T4","card_type":"R","name":"毒蛇","family":"動物","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T3","card_type":"UR","name":"流浪之狼","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"狡猾的紅蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"狡猾的狸貓","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"紅蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"狸貓","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"狼","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"N","name":"堅硬的沙漠幼狼","family":"動物","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"強壯的禿鷹","family":"動物","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"強壯的毒蛇","family":"動物","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T2","card_type":"R","name":"強壯的藍鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T2","card_type":"N","name":"敏捷的白鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"敏捷的溜溜猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T1","card_type":"SSR","name":"蛋殼小雞","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"野豬","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"N","name":"傘蜥","family":"動物","size":"大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"發狂的野豬","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"N","name":"發狂的黑蛇","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"詛咒的大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"詛咒的刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"詛咒的毒蛇","family":"動物","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T4","card_type":"N","name":"詛咒的傘蜥","family":"動物","size":"大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"詛咒的溜溜猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"R","name":"詛咒的藍鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T4","card_type":"N","name":"黑蛇","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"感染的大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"感染的白鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"感染的禿鷹","family":"動物","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"感染的狸貓","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"火屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"感染的狼","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"感染的野豬","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"感染的瘋兔","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T1","card_type":"SR","name":"溜溜猴","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"UR","name":"獅鷲獸","family":"動物","size":"超大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T3","card_type":"SSR","name":"雷極刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T1","card_type":"N","name":"瘋兔","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T3","card_type":"R","name":"憤怒的大嘴鳥","family":"動物","size":"大型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"憤怒的狼","family":"動物","size":"中型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"暴躁的大腳熊","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"暴躁的小雞","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SSR","name":"瘟疫毒鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T2","card_type":"R","name":"藍鼠","family":"動物","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SSR","name":"藍瘋兔","family":"動物","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T1","card_type":"R","name":"蠱惑的土撥鼠","family":"動物","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"N","name":"蠱惑的小野豬","family":"動物","size":"小型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T1","card_type":"N","name":"蠱惑的小雞","family":"動物","size":"小型","battle_role":"戰士·物理","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"蠱惑的沙漠之狼","family":"動物","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"蠱惑的沙漠巨蜥","family":"動物","size":"超大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"蠱惑的沙漠幼狼","family":"動物","size":"小型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T1","card_type":"SR","name":"蠱惑的紅蝙蝠","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T4","card_type":"N","name":"蠱惑的黑蛇","family":"動物","size":"中型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T3","card_type":"R","name":"靈巧的刺蝟","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"地屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"小巴風特","family":"惡魔","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"小惡魔","family":"惡魔","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T2","card_type":"UR","name":"巴風特","family":"惡魔","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"米杜沙","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"米洛斯","family":"惡魔","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"厚實的米杜沙","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"厚實的米洛斯","family":"惡魔","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"厚實的毒魔菇","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"厚實的曼陀羅魔花","family":"惡魔","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SSR","name":"毒菇首領","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"毒魔菇","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"馬爾杜克","family":"惡魔","size":"超大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"強壯的小巴風特","family":"惡魔","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T4","card_type":"R","name":"強壯的蛇女伊絲","family":"惡魔","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T3","card_type":"SR","name":"敏捷的親衛巨蟻","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"R","name":"曼陀羅魔花","family":"惡魔","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"蛇女伊絲","family":"惡魔","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"蛇女祭司","family":"惡魔","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T2","card_type":"UR","name":"惡魔波利","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T2","card_type":"R","name":"詛咒的曼陀羅魔花","family":"惡魔","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"R","name":"詛咒的蛇女伊絲","family":"惡魔","size":"中型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"感染的米洛斯","family":"惡魔","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"感染的毒魔菇","family":"惡魔","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"感染的馬爾杜克","family":"惡魔","size":"超大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T4","card_type":"SR","name":"感染的蛇女祭司","family":"惡魔","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"感染的親衛巨蟻","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"SR","name":"憤怒的小惡魔","family":"惡魔","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"憤怒的蛇女祭司","family":"惡魔","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"親衛巨蟻","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T2","card_type":"SR","name":"蠱惑的小巴風特","family":"惡魔","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"蠱惑的小惡魔","family":"惡魔","size":"小型","battle_role":"刺客·魔法","job":"盜賊","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"蠱惑的米杜沙","family":"惡魔","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SR","name":"靈巧的馬爾杜克","family":"惡魔","size":"超大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"巨嘴噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"兇猛魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SSR","name":"兇殘花怪","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SSR","name":"冰拳摩卡","family":"植物","size":"超大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T2","card_type":"SR","name":"邪惡向日葵","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"厚實的草精","family":"植物","size":"中型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"草精","family":"植物","size":"中型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T3","card_type":"N","name":"乾扁草精","family":"植物","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"堅硬的摩卡","family":"植物","size":"大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T1","card_type":"R","name":"強壯的魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"敏捷的乾扁草精","family":"植物","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T2","card_type":"SR","name":"詛咒的邪惡向日葵","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"詛咒的草精","family":"植物","size":"中型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T3","card_type":"SR","name":"詛咒的摩卡","family":"植物","size":"大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T2","card_type":"SR","name":"詛咒的噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"詛咒的樹精","family":"植物","size":"大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"感染的魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SR","name":"憤怒的噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"憤怒的樹精","family":"植物","size":"大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SR","name":"摩卡","family":"植物","size":"大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"水屬性","bond_job":"射手"},{"tier":"T2","card_type":"SR","name":"暴躁的邪惡向日葵","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SR","name":"噬人花","family":"植物","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"樹精","family":"植物","size":"大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"R","name":"魔菇","family":"植物","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"水屬性","bond_job":"牧師"},{"tier":"T3","card_type":"N","name":"蠱惑的乾扁草精","family":"植物","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SSR","name":"女王甲蟲","family":"聖靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"光屬性","bond_job":"法師"},{"tier":"T1","card_type":"UR","name":"天使波利","family":"聖靈","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"水滴波利","family":"聖靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"近戰","bond_element":"水屬性","bond_job":"法師"},{"tier":"T3","card_type":"SR","name":"火波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"火屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"波利","family":"聖靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"遠程","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"SR","name":"波波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"狡猾的火波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"火屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SR","name":"胡狼頭神","family":"聖靈","size":"超大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T3","card_type":"SR","name":"堅硬的鹿角甲蟲","family":"聖靈","size":"小型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"鹿角甲蟲","family":"聖靈","size":"小型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"發狂的波利","family":"聖靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"遠程","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T1","card_type":"SR","name":"詛咒的波波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"詛咒的鹿角甲蟲","family":"聖靈","size":"小型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T3","card_type":"SR","name":"感染的火波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"火屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SR","name":"感染的胡狼頭神","family":"聖靈","size":"超大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T1","card_type":"SR","name":"憤怒的波波利","family":"聖靈","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"風屬性","bond_job":"牧師"},{"tier":"T1","card_type":"SR","name":"暴躁的水滴波利","family":"聖靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"近戰","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"SR","name":"蠱惑的水滴波利","family":"聖靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"近戰","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"SR","name":"蠱惑的波利","family":"聖靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"遠程","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"靈巧的胡狼頭神","family":"聖靈","size":"超大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"光屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SR","name":"巨石怪","family":"精靈","size":"超大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T2","card_type":"SSR","name":"血蝴蝶","family":"精靈","size":"小型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T4","card_type":"N","name":"沙妖","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"風屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"泥人","family":"精靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"UR","name":"泥怪","family":"精靈","size":"超大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"長老樹精","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"敏捷的巨石怪","family":"精靈","size":"超大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T1","card_type":"SSR","name":"森林守衛","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T2","card_type":"N","name":"森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T1","card_type":"R","name":"發狂的泥人","family":"精靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T1","card_type":"R","name":"詛咒的泥人","family":"精靈","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T2","card_type":"N","name":"詛咒的森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T2","card_type":"SR","name":"感染的長老樹精","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T3","card_type":"SSR","name":"熔岩波利","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"火屬性","bond_job":"法師"},{"tier":"T4","card_type":"N","name":"暴躁的沙妖","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"風屬性","bond_job":"法師"},{"tier":"T2","card_type":"SR","name":"暴躁的長老樹精","family":"精靈","size":"超大型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SR","name":"蠱惑的巨石怪","family":"精靈","size":"超大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"地屬性","bond_job":"射手"},{"tier":"T4","card_type":"N","name":"蠱惑的沙妖","family":"精靈","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"風屬性","bond_job":"法師"},{"tier":"T2","card_type":"N","name":"靈巧的森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T4","card_type":"N","name":"靈巧的森靈","family":"精靈","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"地屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SSR","name":"眼鏡蛇王","family":"動物","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SSR","name":"魔眼蛇女","family":"惡魔","size":"中型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"射手"},{"tier":"T4","card_type":"SSR","name":"牛頭領主","family":"惡魔","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T4","card_type":"SSR","name":"怨骨石奴","family":"幽靈","size":"中型","battle_role":"牧師·物理","job":"服事","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"牧師"},{"tier":"T4","card_type":"SSR","name":"月影雷喵","family":"幽靈","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SSR","name":"帕莎娜首領","family":"人形","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T4","card_type":"SSR","name":"蜥蜴人","family":"人形","size":"大型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"光屬性","bond_job":"射手"},{"tier":"T4","card_type":"UR","name":"沙葬者","family":"精靈","size":"超大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T4","card_type":"UR","name":"迷宮守護者","family":"聖靈","size":"大型","battle_role":"牧師·物理","job":"服事","bond_distance":"近戰","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T4","card_type":"UR","name":"古埃及王","family":"人形","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"法師"},{"tier":"T4","card_type":"UR","name":"法老王","family":"幽靈","size":"大型","battle_role":"戰士·魔法","job":"商人","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T4","card_type":"SSR","name":"石錘巨人","family":"精靈","size":"中型","battle_role":"坦克·魔法","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"N","name":"腐屍","family":"幽靈","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"N","name":"卡拉蟹","family":"動物","size":"超大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"坦克"},{"tier":"T5","card_type":"N","name":"梅納海葵","family":"植物","size":"小型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"牧師"},{"tier":"T5","card_type":"N","name":"卡那多斯","family":"動物","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"R","name":"邪骸海盜","family":"惡魔","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"火屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"邪骸食人魚","family":"惡魔","size":"小型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"人魚","family":"人形","size":"中型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"光屬性","bond_job":"法師"},{"tier":"T5","card_type":"R","name":"劍魚","family":"動物","size":"超大型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"風屬性","bond_job":"戰士"},{"tier":"T5","card_type":"R","name":"水母","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"毒屬性","bond_job":"法師"},{"tier":"T5","card_type":"R","name":"馬克","family":"動物","size":"中型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"風屬性","bond_job":"射手"},{"tier":"T5","card_type":"R","name":"螃蟹","family":"動物","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"R","name":"海星","family":"動物","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"光屬性","bond_job":"法師"},{"tier":"T5","card_type":"SR","name":"短劍海盜骷髏","family":"幽靈","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"變異幽浮水母","family":"幽靈","size":"小型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"暗屬性","bond_job":"法師"},{"tier":"T5","card_type":"SR","name":"人魚士兵長","family":"人形","size":"大型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"人魚士兵","family":"人形","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"烏賊","family":"動物","size":"大型","battle_role":"法師·魔法","job":"魔法師","bond_distance":"遠程","bond_element":"水屬性","bond_job":"法師"},{"tier":"T5","card_type":"SR","name":"貝殼魔靈","family":"精靈","size":"中型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T5","card_type":"SR","name":"食人魚","family":"動物","size":"小型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SR","name":"螯蝦","family":"動物","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SSR","name":"人魚近衛","family":"人形","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"雷屬性","bond_job":"戰士"},{"tier":"T5","card_type":"SSR","name":"青琴公主","family":"人形","size":"中型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"光屬性","bond_job":"牧師"},{"tier":"T5","card_type":"SSR","name":"賽杜拉","family":"幽靈","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"刺客"},{"tier":"T5","card_type":"SSR","name":"邪骸大副","family":"幽靈","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"地屬性","bond_job":"坦克"},{"tier":"T5","card_type":"SSR","name":"刺甲魔靈","family":"精靈","size":"大型","battle_role":"坦克·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"坦克"},{"tier":"T5","card_type":"SSR","name":"沸血馬克","family":"動物","size":"中型","battle_role":"射手·物理","job":"弓箭手","bond_distance":"遠程","bond_element":"火屬性","bond_job":"射手"},{"tier":"T5","card_type":"SSR","name":"變異食人魚","family":"動物","size":"小型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"風屬性","bond_job":"刺客"},{"tier":"T5","card_type":"SSR","name":"紅海星","family":"動物","size":"中型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"水屬性","bond_job":"戰士"},{"tier":"T5","card_type":"UR","name":"海盜之王","family":"幽靈","size":"大型","battle_role":"戰士·物理","job":"劍士","bond_distance":"近戰","bond_element":"暗屬性","bond_job":"戰士"},{"tier":"T5","card_type":"UR","name":"魔鬼大烏賊","family":"動物","size":"超大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"毒屬性","bond_job":"刺客"},{"tier":"T5","card_type":"UR","name":"大腳龍蝦","family":"動物","size":"超大型","battle_role":"刺客·物理","job":"盜賊","bond_distance":"近戰","bond_element":"水屬性","bond_job":"刺客"},{"tier":"T5","card_type":"UR","name":"海神","family":"聖靈","size":"大型","battle_role":"牧師·魔法","job":"服事","bond_distance":"遠程","bond_element":"雷屬性","bond_job":"牧師"}];
     const bondFilters = [
       { key: "distance", field: "bond_distance", container: "#distance-options" },
       { key: "element", field: "bond_element", container: "#element-options" },
@@ -1443,9 +1555,8 @@
       name: item => item.pet.name,
       family: item => item.pet.family,
       size: item => item.pet.size,
+      attribute: item => item.pet.bond_element,
       battle_role: item => item.pet.battle_role,
-      job: item => item.pet.job,
-      monster: item => rarityRank[item.pet.card_type] ?? 0,
       bonds: item => item.matchedBonds.length
     };
 
@@ -1470,7 +1581,7 @@
     }
 
     function defaultSortDirection(key) {
-      return ["tier", "card_type", "monster", "bonds"].includes(key) ? -1 : 1;
+      return ["tier", "card_type", "bonds"].includes(key) ? -1 : 1;
     }
 
     function setSort(key, direction) {
@@ -1527,7 +1638,7 @@
     }
 
     function displayBondValue(value) {
-      return value.replace(/屬性$/, "屬");
+      return value.replace(/屬性?$/, "");
     }
 
     function matchesRolePair(pet) {
@@ -1557,7 +1668,7 @@
         const option = document.createElement("option");
         option.value = String(count);
         option.textContent = count === 0
-          ? (max === 0 ? "先勾選羈絆" : "不限制")
+          ? (max === 0 ? "先選羈絆" : "不限制")
           : `至少 ${count} 類`;
         minimumBondSelect.append(option);
       }
@@ -1636,7 +1747,7 @@
         job.textContent = pair.job;
         const arrow = document.createElement("span");
         arrow.className = "pair-arrow";
-        arrow.textContent = "↕";
+        arrow.textContent = "·";
         const role = document.createElement("span");
         role.className = "pair-role";
         role.textContent = pair.role;
@@ -1708,13 +1819,12 @@
         const { pet, matchedBonds } = item;
         const row = document.createElement("tr");
         createCell(row, pet.tier, "", "T級");
-        createCell(row, pet.card_type, "", "卡別");
+        createCell(row, pet.card_type, "", "魔物");
         createCell(row, pet.name, "name", "寵物名");
         createCell(row, pet.family, "", "類型");
         createCell(row, pet.size, "", "體型");
+        createCell(row, displayBondValue(pet.bond_element), "", "屬性");
         createCell(row, pet.battle_role, "", "戰鬥定位");
-        createCell(row, pet.job, "", "職業");
-        createCell(row, pet.monster, "", "魔物");
         const bondCell = document.createElement("td");
         bondCell.className = "bond-cell";
         bondCell.setAttribute("aria-label", "符合的羈絆");
@@ -1732,7 +1842,7 @@
         const row = document.createElement("tr");
         const cell = document.createElement("td");
         cell.className = "empty";
-        cell.colSpan = 9;
+        cell.colSpan = 8;
         cell.textContent = "沒有符合的資料，請調整篩選設定。";
         row.append(cell);
         resultsBody.append(row);
